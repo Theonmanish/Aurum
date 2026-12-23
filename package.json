@@ -1,0 +1,32 @@
+{
+  "name": "Vauro",
+  "productName": "Vauro",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vauro is a minimal desktop browser built with Electron and React.",
+  "main": "dist-electron/main.js",
+  "build": {
+    "appId": "com.Vauro.browser",
+    "productName": "Vauro"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -p tsconfig.electron.json && tsc -b && vite build",
+    "test:voice": "npm run build && node --test tests/voice.test.cjs",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vosk-koffi": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "electron": "^45.8.2",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.0"
+  }
+}
